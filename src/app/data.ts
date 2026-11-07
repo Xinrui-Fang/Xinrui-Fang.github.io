@@ -129,7 +129,7 @@ export const publications: Publication[] = [
     title: "LLM-based In-situ Thought Exchanges for Critical Paper Reading",
     authors:
       "Xinrui Fang, Anran Xu, Chi-Lan Yang, Ya-Fang Lin, Sylvain Malacria, Koji Yatani",
-    venueDetail: "In Proceedings of the 31st International Conference on Intelligent User Interfaces (ACM IUI) 2026.",
+    venueDetail: "In Proceedings of the 31st International Conference on Intelligent User Interfaces (IUI '26) 2026.",
     teaserImage: "/teaser-iui26.png",
     links: [
       { label: "PDF", url: "https://doi.org/10.1145/3742413.3789069" },
@@ -179,7 +179,7 @@ export const publications: Publication[] = [
       "VoLearn: A Cross-Modal Operable Motion-Learning System Combined with Virtual Avatar and Auditory Feedback",
     authors: "Chengshuo Xia, Xinrui Fang, Riku Arakawa, Yuta Sugiura",
     venueDetail:
-      "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT), 2022.",
+      "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (IMWUT '22), 2022.",
     links: [
       { label: "PDF", url: "https://doi.org/10.1145/3534576" },
       { label: "Video", url: "#" },
@@ -190,7 +190,7 @@ export const publications: Publication[] = [
     title:
       "Knock Knock: A Children-oriented Vocabulary Learning Tangible User Interaction System",
     authors: "Xinrui Fang, Takuro Watanabe, Chengshuo Xia, Arthur Torck",
-    venueDetail: "Proceedings of the Augmented Humans International Conference (AHs), 2022.",
+    venueDetail: "Proceedings of the Augmented Humans International Conference (AHs '22), 2022.",
     links: [{ label: "PDF", url: "https://doi.org/10.1145/3519391.3519403" }],
     award: "Sony Sensing Solution Hackathon: Outstanding Award",
   },
@@ -198,7 +198,7 @@ export const publications: Publication[] = [
     venue: "Asian CHI 2021",
     title: "FacialPen: Using Facial Detection to Augment Pen-Based Interaction",
     authors: "Xinrui Fang, Chengshuo Xia, Yuta Sugiura",
-    venueDetail: "Proceedings of the Asian CHI Symposium 2021 (Asian CHI), 2021.",
+    venueDetail: "Proceedings of the Asian CHI Symposium 2021 (Asian CHI '21), 2021.",
     links: [{ label: "PDF", url: "https://doi.org/10.1145/3429360.3467672" }],
   },
   {
@@ -206,7 +206,7 @@ export const publications: Publication[] = [
     title: "VoLearn: An Operable Motor Learning System with Auditory Feedback",
     authors: "Chengshuo Xia, Xinrui Fang, Yuta Sugiura",
     venueDetail:
-      "Adjunct Proceedings of the 34th Annual ACM Symposium on User Interface Software and Technology (UIST Demo), 2022.",
+      "Adjunct Proceedings of the 34th Annual ACM Symposium on User Interface Software and Technology (UIST Demo '21), 2021.",
     links: [{ label: "PDF", url: "https://doi.org/10.1145/3474349.3480186" }],
   },
 ];

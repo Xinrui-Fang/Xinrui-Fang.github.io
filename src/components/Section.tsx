@@ -1,5 +1,4 @@
 import type { NewsItem, Publication } from "@/app/data";
-import { assetPath } from "@/lib/asset-path";
 
 export function Section({
   title,
@@ -33,105 +32,71 @@ export function NewsList({ items }: { items: NewsItem[] }) {
   );
 }
 
+function linkBracketLabel(label: string) {
+  const map: Record<string, string> = {
+    PDF: "pdf",
+    Code: "code",
+    Video: "video",
+    "Project Page": "project",
+    "Live Demo": "demo",
+  };
+  return map[label] ?? label.toLowerCase();
+}
+
+/** Layout inspired by andrewhead.info — keeps site fonts unchanged */
 export function PublicationItem({ p }: { p: Publication }) {
-  const liveDemoUrl = p.links?.find((l) => l.label === "Live Demo")?.url;
-  const hasTeaserCard = Boolean(p.teaserImage);
-  const titleEl = (
-    <span className="font-semibold inline-block">
-      {p.teaserImage ? (
-        <span className="inline-block decoration-[#ccc] underline-offset-2 group-hover:underline">
-          {p.title}
-        </span>
-      ) : (
-        p.title
-      )}
-    </span>
-  );
   return (
-    <div
-      className={`mb-8 last:mb-0 -mx-2 px-2 py-1 rounded-lg transition-all duration-200 border border-transparent hover:bg-white hover:shadow-md hover:shadow-[#000000]/[0.08] hover:border hover:border-[#e5e5e5] ${hasTeaserCard ? "group relative" : ""}`}
-    >
-      {hasTeaserCard && (
-        <span className="absolute right-full mr-3 top-0 flex items-start opacity-0 pointer-events-none group-hover:opacity-100 group-hover:pointer-events-auto transition-opacity z-10">
-          {liveDemoUrl ? (
-            <a
-              href={liveDemoUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="w-64 shrink-0 overflow-hidden rounded border border-[#e5e5e5] bg-white shadow-md block hover:shadow-lg transition-shadow focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a1a1a] focus-visible:ring-offset-2"
-            >
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={assetPath(p.teaserImage!)}
-                alt="View Live Demo"
-                className="w-full h-auto block align-top"
-                width={256}
-              />
-            </a>
-          ) : (
-            <span className="w-64 shrink-0 overflow-hidden rounded border border-[#e5e5e5] bg-white shadow-md block">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={assetPath(p.teaserImage!)}
-                alt=""
-                className="w-full h-auto block align-top"
-                width={256}
-              />
-            </span>
-          )}
-        </span>
-      )}
-      <p className="mb-1">
-        <span className="font-medium">{p.venue}</span>
-        <br />
-        {liveDemoUrl && hasTeaserCard ? (
-          <a
-            href={liveDemoUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold inline-block no-underline text-[#1a1a1a] hover:text-[#1a1a1a] rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a1a1a] focus-visible:ring-offset-2 cursor-pointer"
-          >
-            <span className="inline-block decoration-[#ccc] underline-offset-2 group-hover:underline">
-              {p.title}
-            </span>
-          </a>
-        ) : (
-          titleEl
+    <div className="publication-list pb-4 last:pb-0 leading-6">
+      <p className="mb-0">
+        <span className="font-semibold">{p.title}</span>
+        {p.links && p.links.length > 0 && (
+          <span className="text-[0.9em]">
+            {" "}
+            {p.links.map((link, i) => (
+              <span key={i}>
+                {i > 0 && " "}
+                <a
+                  href={link.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="rounded text-[#2a7ae2] no-underline hover:underline focus:outline-none focus-visible:ring-2 focus-visible:ring-[#2a7ae2] focus-visible:ring-offset-1"
+                >
+                  [{linkBracketLabel(link.label)}]
+                </a>
+              </span>
+            ))}
+          </span>
         )}
         <br />
         <span>
-          {p.authors.split(", ").map((author, i) => (
-            <span key={i}>
-              {i > 0 && ", "}
-              {author.trim() === "Xinrui Fang" ? (
-                <strong>Xinrui Fang</strong>
-              ) : (
-                author
-              )}
-            </span>
-          ))}
+          {p.authors.split(", ").map((author, i, arr) => {
+            const name = author.trim();
+            const isLast = i === arr.length - 1;
+            return (
+              <span key={i}>
+                {i > 0 && (isLast && arr.length > 1 ? ", and " : ", ")}
+                {name === "Xinrui Fang" ? (
+                  <span className="underline decoration-[#bbb] underline-offset-[3px] decoration-1">
+                    Xinrui Fang
+                  </span>
+                ) : (
+                  name
+                )}
+              </span>
+            );
+          })}
         </span>
         <br />
-        <em className="text-[#666]">{p.venueDetail}</em>
+        <span>{p.venueDetail}</span>
         {p.award && (
           <>
             <br />
-            <span className="font-sans text-sm text-amber-800">🏆 {p.award}</span>
+            <span className="font-sans text-sm text-amber-800">
+              🏆 {p.award}
+            </span>
           </>
         )}
       </p>
-      {p.links && (
-        <p className="mt-2 text-sm text-[#666]">
-          {p.links.map((link, i) => (
-            <span key={i}>
-              {i > 0 && " · "}
-              <a href={link.url} target="_blank" rel="noopener noreferrer" className="underline decoration-[#ccc] underline-offset-2 hover:decoration-[#666] transition-colors rounded focus:outline-none focus-visible:ring-2 focus-visible:ring-[#1a1a1a] focus-visible:ring-offset-1">
-                {link.label}
-              </a>
-            </span>
-          ))}
-        </p>
-      )}
     </div>
   );
 }
