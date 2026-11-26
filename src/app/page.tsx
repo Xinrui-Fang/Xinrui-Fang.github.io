@@ -117,31 +117,44 @@ export default function Home() {
             className="block h-auto w-full"
             unoptimized
           />
-          <div className="relative mt-2 h-5 font-sans text-xs text-[#666] sm:h-6 sm:text-sm">
+          <div className="relative mt-2 h-10 font-sans text-xs text-[#666] sm:h-12 sm:text-sm">
             {/* Centers match character clusters in the illustration (~13.5% / 53% / 88%) */}
-            <a
-              href="https://doi.org/10.1145/3706599.3719883"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="absolute left-[13.5%] inline-flex -translate-x-1/2 items-center gap-0.5 whitespace-nowrap text-[#666] no-underline hover:text-[#1a1a1a] hover:underline"
-            >
-              CHI EA &apos;25
-              <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
-              <span className="sr-only">(opens in new tab)</span>
-            </a>
-            <a
-              href="https://doi.org/10.1145/3742413.3789069"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="absolute left-[53%] inline-flex -translate-x-1/2 items-center gap-0.5 whitespace-nowrap text-[#666] no-underline hover:text-[#1a1a1a] hover:underline"
-            >
-              IUI &apos;26
-              <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
-              <span className="sr-only">(opens in new tab)</span>
-            </a>
-            <span className="absolute left-[88%] -translate-x-1/2 whitespace-nowrap">
-              Coming Soon
-            </span>
+            <div className="absolute left-[13.5%] flex -translate-x-1/2 flex-col items-center text-center">
+              <a
+                href="https://doi.org/10.1145/3706599.3719883"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-0.5 whitespace-nowrap text-[#666] no-underline hover:text-[#1a1a1a] hover:underline"
+              >
+                CHI EA &apos;25
+                <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
+                <span className="sr-only">(opens in new tab)</span>
+              </a>
+              <span className="mt-0.5 whitespace-nowrap text-[0.85em] text-[#999]">
+                Explore Citation Practice
+              </span>
+            </div>
+            <div className="absolute left-[53%] flex -translate-x-1/2 flex-col items-center text-center">
+              <a
+                href="https://doi.org/10.1145/3742413.3789069"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-0.5 whitespace-nowrap text-[#666] no-underline hover:text-[#1a1a1a] hover:underline"
+              >
+                IUI &apos;26
+                <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
+                <span className="sr-only">(opens in new tab)</span>
+              </a>
+              <span className="mt-0.5 whitespace-nowrap text-[0.85em] text-[#999]">
+                Critical Paper Reading
+              </span>
+            </div>
+            <div className="absolute left-[88%] flex -translate-x-1/2 flex-col items-center text-center">
+              <span className="whitespace-nowrap">Coming Soon</span>
+              <span className="mt-0.5 whitespace-nowrap text-[0.85em] text-[#999]">
+                Inline Citation Verification
+              </span>
+            </div>
           </div>
         </div>
       </Section>
