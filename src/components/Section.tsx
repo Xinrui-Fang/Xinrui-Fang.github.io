@@ -46,7 +46,10 @@ function linkBracketLabel(label: string) {
 /** Layout inspired by andrewhead.info — keeps site fonts unchanged */
 export function PublicationItem({ p }: { p: Publication }) {
   return (
-    <div className="publication-list pb-4 last:pb-0 leading-6">
+    <div
+      id={p.id}
+      className="publication-list scroll-mt-24 pb-4 last:pb-0 leading-6"
+    >
       <p className="mb-0">
         <span className="font-semibold">{p.title}</span>
         {p.links && p.links.length > 0 && (

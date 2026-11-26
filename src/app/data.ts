@@ -4,6 +4,7 @@ export type NewsItem = {
 };
 
 export type Publication = {
+  id?: string;
   venue: string;
   title: string;
   authors: string;
@@ -125,6 +126,7 @@ export const news: NewsItem[] = [
 
 export const publications: Publication[] = [
   {
+    id: "iui-2026",
     venue: "IUI 2026",
     title: "LLM-based In-situ Thought Exchanges for Critical Paper Reading",
     authors:
@@ -148,6 +150,7 @@ export const publications: Publication[] = [
     links: [{ label: "PDF", url: "https://doi.org/10.1145/3795011.3797158" }],
   },
   {
+    id: "chi-ea-2025",
     venue: "CHI 2025",
     title:
       "Exploring Practices, Challenges, and Design Implications for Citation Foraging, Management, and Synthesis",

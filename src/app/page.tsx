@@ -4,7 +4,7 @@ import { assetPath } from "@/lib/asset-path";
 import { CollapsibleNewsList } from "@/components/CollapsibleNewsList";
 import { news, publications } from "./data";
 import Image from "next/image";
-import { GraduationCap, Github, Linkedin, Twitter, FileText } from "lucide-react";
+import { GraduationCap, Github, Linkedin, Twitter, FileText, ExternalLink } from "lucide-react";
 
 export default function Home() {
   return (
@@ -99,17 +99,16 @@ export default function Home() {
 
       <Section id="research" title="Research Interests">
         <p>
-          <strong>Human-Computer Interaction:</strong> I am interested in understanding how AI is reshaping human life and in  designing AI systems that <span style={{
-      backgroundColor: "#d9f7e8",
-      padding: "2px 5px",
-      borderRadius: "4px",
-    }}>augment human thinking</span> rather than replace it, while <span style={{
-      backgroundColor: "#fff3b0",
-      padding: "2px 5px",
-      borderRadius: "4px",
-    }}>fostering human well-being</span> rather than undermining it.
+          <strong>Human-Computer Interaction:</strong> My PhD research focuses on
+          understanding and fostering critical engagement in scholarly
+          communication with LLMs. More broadly, I study how AI is reshaping
+          human life and how to design AI systems that support human thinking
+          and well-being.
         </p>
-        <div className="mt-6">
+        <div className="my-6 flex justify-center" aria-hidden>
+          <div className="w-40 border-t border-dashed border-[#ccc] sm:w-52" />
+        </div>
+        <div>
           <Image
             src={assetPath("/research-interest.png")}
             alt="Illustration of researchers and AI collaborating on reading, writing, and inquiry"
@@ -118,6 +117,32 @@ export default function Home() {
             className="block h-auto w-full"
             unoptimized
           />
+          <div className="relative mt-2 h-5 font-sans text-xs text-[#666] sm:h-6 sm:text-sm">
+            {/* Centers match character clusters in the illustration (~13.5% / 53% / 88%) */}
+            <a
+              href="https://doi.org/10.1145/3706599.3719883"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute left-[13.5%] inline-flex -translate-x-1/2 items-center gap-0.5 whitespace-nowrap text-[#666] no-underline hover:text-[#1a1a1a] hover:underline"
+            >
+              CHI EA &apos;25
+              <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
+              <span className="sr-only">(opens in new tab)</span>
+            </a>
+            <a
+              href="https://doi.org/10.1145/3742413.3789069"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="absolute left-[53%] inline-flex -translate-x-1/2 items-center gap-0.5 whitespace-nowrap text-[#666] no-underline hover:text-[#1a1a1a] hover:underline"
+            >
+              IUI &apos;26
+              <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
+              <span className="sr-only">(opens in new tab)</span>
+            </a>
+            <span className="absolute left-[88%] -translate-x-1/2 whitespace-nowrap">
+              Coming Soon
+            </span>
+          </div>
         </div>
       </Section>
 
