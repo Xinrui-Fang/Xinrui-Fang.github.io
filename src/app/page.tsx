@@ -197,8 +197,11 @@ export default function Home() {
         </ul>
       </Section>
 
-      <footer className="mt-24 pt-8 border-t border-[#e5e5e5] font-sans text-xs text-[#999]">
-        Designed by Xinrui with Cursor
+      <footer className="mt-24 pt-8 border-t border-[#e5e5e5] font-sans text-xs leading-relaxed text-[#999]">
+        © {new Date().getFullYear()} Xinrui Fang. All rights reserved.
+        <br />
+        All character visual assets on this website are original works.
+        Unauthorized reproduction or commercial use is prohibited.
       </footer>
       </main>
     </div>
