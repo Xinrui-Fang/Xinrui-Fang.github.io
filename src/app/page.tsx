@@ -99,7 +99,7 @@ export default function Home() {
 
       <Section id="research" title="Research Interests">
         <p>
-          <strong>Human Computer Interaction:</strong> I am interested in understanding how AI is reshaping human life and in  designing AI systems that <span style={{
+          <strong>Human-Computer Interaction:</strong> I am interested in understanding how AI is reshaping human life and in  designing AI systems that <span style={{
       backgroundColor: "#d9f7e8",
       padding: "2px 5px",
       borderRadius: "4px",
@@ -109,6 +109,16 @@ export default function Home() {
       borderRadius: "4px",
     }}>fostering human well-being</span> rather than undermining it.
         </p>
+        <div className="mt-6">
+          <Image
+            src={assetPath("/research-interest.png")}
+            alt="Illustration of researchers and AI collaborating on reading, writing, and inquiry"
+            width={1200}
+            height={675}
+            className="block h-auto w-full"
+            unoptimized
+          />
+        </div>
       </Section>
 
       <Section id="news" title="News">
