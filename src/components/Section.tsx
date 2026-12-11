@@ -94,7 +94,7 @@ export function PublicationItem({ p }: { p: Publication }) {
         {p.award && (
           <>
             <br />
-            <span className="font-sans text-sm text-amber-800">
+            <span className="font-sans text-sm text-red-600">
               🏆 {p.award}
             </span>
           </>

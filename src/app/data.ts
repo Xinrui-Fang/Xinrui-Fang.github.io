@@ -126,6 +126,18 @@ export const news: NewsItem[] = [
 
 export const publications: Publication[] = [
   {
+    id: "arxiv-2610-05355",
+    venue: "arXiv 2026",
+    title: "Rethinking Inline Citation Verification in Scholarly Communication",
+    authors:
+      "Xinrui Fang, Reese Fairchild, Nasi Wang, Anran Xu, Simo Hosio, Sylvain Malacria, Koji Yatani",
+    venueDetail: "arXiv:2610.05355, 2026.",
+    links: [
+      { label: "PDF", url: "https://arxiv.org/pdf/2610.05355" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2610.05355" },
+    ],
+  },
+  {
     id: "iui-2026",
     venue: "IUI 2026",
     title: "LLM-based In-situ Thought Exchanges for Critical Paper Reading",
@@ -135,6 +147,7 @@ export const publications: Publication[] = [
     teaserImage: "/teaser-iui26.png",
     links: [
       { label: "PDF", url: "https://doi.org/10.1145/3742413.3789069" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2510.15234" },
       { label: "Code", url: "https://github.com/Xinrui-Fang/InSituCPR" },
       { label: "Project Page", url: "https://xinrui.design/InSituCPR/" },
       { label: "Live Demo", url: "https://insitucpr.org/" },
