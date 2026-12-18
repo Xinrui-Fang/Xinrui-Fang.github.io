@@ -150,7 +150,16 @@ export default function Home() {
               </span>
             </div>
             <div className="absolute left-[88%] flex -translate-x-1/2 flex-col items-center text-center">
-              <span className="whitespace-nowrap">Coming Soon</span>
+              <a
+                href="https://arxiv.org/pdf/2610.05355"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-0.5 whitespace-nowrap text-[#666] no-underline hover:text-[#1a1a1a] hover:underline"
+              >
+                CHI &apos;27
+                <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
+                <span className="sr-only">(opens in new tab)</span>
+              </a>
               <span className="mt-0.5 whitespace-nowrap text-[0.85em] text-[#999]">
                 Inline Citation Verification
               </span>

@@ -16,6 +16,11 @@ export type Publication = {
 
 export const news: NewsItem[] = [
   {
+    date: "[Dec. 2026]",
+    content:
+      "🎉 One first-authored paper has been accepted to ACM CHI 2027.",
+  },
+  {
     date: "[Oct. 2026]",
     content:
       "✈️ Visited the <a href=\"https://ex-situ.lisn.upsaclay.fr/\" target=\"_blank\" rel=\"noopener noreferrer\">Ex)situ Group</a> at Université Paris-Sacla and the <a href=\"https://loop.lille.inria.fr/\" target=\"_blank\" rel=\"noopener noreferrer\">Loop Group</a>  at Inria Lille, and gave research talks at both.",
@@ -126,12 +131,13 @@ export const news: NewsItem[] = [
 
 export const publications: Publication[] = [
   {
-    id: "arxiv-2610-05355",
-    venue: "arXiv 2026",
+    id: "chi-2027",
+    venue: "CHI 2027",
     title: "Rethinking Inline Citation Verification in Scholarly Communication",
     authors:
       "Xinrui Fang, Reese Fairchild, Nasi Wang, Anran Xu, Simo Hosio, Sylvain Malacria, Koji Yatani",
-    venueDetail: "arXiv:2610.05355, 2026.",
+    venueDetail:
+      "In Proceedings of the CHI Conference on Human Factors in Computing Systems (CHI '27), 2027.",
     links: [
       { label: "PDF", url: "https://arxiv.org/pdf/2610.05355" },
       { label: "arXiv", url: "https://arxiv.org/abs/2610.05355" },
@@ -143,7 +149,7 @@ export const publications: Publication[] = [
     title: "LLM-based In-situ Thought Exchanges for Critical Paper Reading",
     authors:
       "Xinrui Fang, Anran Xu, Chi-Lan Yang, Ya-Fang Lin, Sylvain Malacria, Koji Yatani",
-    venueDetail: "In Proceedings of the 31st International Conference on Intelligent User Interfaces (IUI '26) 2026.",
+    venueDetail: "In Proceedings of the 31st International Conference on Intelligent User Interfaces (IUI '26), 2026.",
     teaserImage: "/teaser-iui26.png",
     links: [
       { label: "PDF", url: "https://doi.org/10.1145/3742413.3789069" },
