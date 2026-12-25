@@ -101,9 +101,8 @@ export default function Home() {
         <p>
           <strong>Human-Computer Interaction:</strong> My PhD research focuses on
           understanding and fostering critical engagement in scholarly
-          communication with LLMs. More broadly, I study how AI is reshaping
-          human life and how to design AI systems that support human thinking
-          and well-being.
+          communication with AI. More broadly, my research explores how AI is reshaping human thinking and well-being, 
+          and how we can design AI to augment human cognition and promote well-being.
         </p>
         <div className="my-6 flex justify-center" aria-hidden>
           <div className="w-40 border-t border-dashed border-[#ccc] sm:w-52" />
