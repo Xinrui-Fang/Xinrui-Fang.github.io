@@ -107,7 +107,7 @@ export default function Home() {
         <div className="my-6 flex justify-center" aria-hidden>
           <div className="w-40 border-t border-dashed border-[#ccc] sm:w-52" />
         </div>
-        <div>
+        <div className="mx-auto w-[82%] sm:w-[78%]">
           <Image
             src={assetPath("/research-interest.png")}
             alt="Illustration of researchers and AI collaborating on reading, writing, and inquiry"
@@ -116,7 +116,7 @@ export default function Home() {
             className="block h-auto w-full"
             unoptimized
           />
-          <div className="relative mt-2 h-10 font-sans text-xs text-[#666] sm:h-12 sm:text-sm">
+          <div className="relative mt-2 h-14 font-sans text-xs text-[#666] sm:h-12 sm:text-sm">
             {/* Centers match character clusters in the illustration (~13.5% / 53% / 88%) */}
             <div className="absolute left-[13.5%] flex -translate-x-1/2 flex-col items-center text-center">
               <a
@@ -129,8 +129,15 @@ export default function Home() {
                 <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
                 <span className="sr-only">(opens in new tab)</span>
               </a>
-              <span className="mt-0.5 whitespace-nowrap text-[0.85em] text-[#999]">
-                Explore Citation Practice
+              <span className="mt-0.5 text-center text-[0.85em] leading-snug text-[#999]">
+                <span className="whitespace-nowrap sm:hidden">
+                  Explore Citation
+                  <br />
+                  Practice
+                </span>
+                <span className="hidden whitespace-nowrap sm:inline">
+                  Explore Citation Practice
+                </span>
               </span>
             </div>
             <div className="absolute left-[53%] flex -translate-x-1/2 flex-col items-center text-center">
@@ -144,8 +151,15 @@ export default function Home() {
                 <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
                 <span className="sr-only">(opens in new tab)</span>
               </a>
-              <span className="mt-0.5 whitespace-nowrap text-[0.85em] text-[#999]">
-                Critical Paper Reading
+              <span className="mt-0.5 text-center text-[0.85em] leading-snug text-[#999]">
+                <span className="whitespace-nowrap sm:hidden">
+                  Critical Paper
+                  <br />
+                  Reading
+                </span>
+                <span className="hidden whitespace-nowrap sm:inline">
+                  Critical Paper Reading
+                </span>
               </span>
             </div>
             <div className="absolute left-[88%] flex -translate-x-1/2 flex-col items-center text-center">
@@ -159,8 +173,15 @@ export default function Home() {
                 <ExternalLink size={11} strokeWidth={2} aria-hidden className="opacity-70" />
                 <span className="sr-only">(opens in new tab)</span>
               </a>
-              <span className="mt-0.5 whitespace-nowrap text-[0.85em] text-[#999]">
-                Inline Citation Verification
+              <span className="mt-0.5 text-center text-[0.85em] leading-snug text-[#999]">
+                <span className="whitespace-nowrap sm:hidden">
+                  Inline Citation
+                  <br />
+                  Verification
+                </span>
+                <span className="hidden whitespace-nowrap sm:inline">
+                  Inline Citation Verification
+                </span>
               </span>
             </div>
           </div>
