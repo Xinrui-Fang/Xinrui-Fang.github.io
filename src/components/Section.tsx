@@ -99,6 +99,12 @@ export function PublicationItem({ p }: { p: Publication }) {
             </span>
           </>
         )}
+        {p.note && (
+          <>
+            <br />
+            <span className="font-sans text-sm">{p.note}</span>
+          </>
+        )}
       </p>
     </div>
   );

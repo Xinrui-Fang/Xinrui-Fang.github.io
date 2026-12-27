@@ -12,6 +12,7 @@ export type Publication = {
   links?: { label: string; url: string }[];
   teaserImage?: string;
   award?: string;
+  note?: string;
 };
 
 export const news: NewsItem[] = [
@@ -167,6 +168,7 @@ export const publications: Publication[] = [
     venueDetail:
       "In Proceedings of the Augmented Humans International Conference (AHs EA '26), 2026.",
     links: [{ label: "PDF", url: "https://doi.org/10.1145/3795011.3797158" }],
+    note: "🧑‍💻 Workshop Organizer",
   },
   {
     id: "chi-ea-2025",
@@ -186,6 +188,7 @@ export const publications: Publication[] = [
     venueDetail:
       "In Extended Abstracts of the CHI Conference on Human Factors in Computing Systems (CHI EA '25), 2025.",
     links: [{ label: "PDF", url: "https://doi.org/10.1145/3706599.3706723" }],
+    note: "🧑‍💻 Workshop Organizer",
   },
   {
     venue: "CPHS 2022",
