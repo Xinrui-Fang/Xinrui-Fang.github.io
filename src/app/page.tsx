@@ -99,10 +99,8 @@ export default function Home() {
 
       <Section id="research" title="Research Interests">
         <p>
-          <strong>Human-Computer Interaction:</strong> My PhD research focuses on
-          understanding and fostering critical engagement in scholarly
-          communication with AI. More broadly, my research explores how AI is reshaping human thinking and well-being, 
-          and how we can design AI to augment human cognition and promote well-being.
+          <strong>Human-Computer Interaction:</strong> My PhD research focuses on learning how AI can augment critical engagement in 
+          scholarly communication without replacing human cognition. More broadly, my research explores Human-AI collaboration for human flourishing.
         </p>
         <div className="my-6 flex justify-center" aria-hidden>
           <div className="w-40 border-t border-dashed border-[#ccc] sm:w-52" />
